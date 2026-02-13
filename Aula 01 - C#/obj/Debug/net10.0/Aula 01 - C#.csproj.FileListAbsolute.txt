@@ -1,0 +1,14 @@
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\bin\Debug\net10.0\Aula 01 - C#.exe
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\bin\Debug\net10.0\Aula 01 - C#.deps.json
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\bin\Debug\net10.0\Aula 01 - C#.runtimeconfig.json
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\bin\Debug\net10.0\Aula 01 - C#.dll
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\bin\Debug\net10.0\Aula 01 - C#.pdb
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.dll
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\refint\Aula 01 - C#.dll
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.pdb
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\Aula 01 - C#.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\SENAC\3º Periodo\Programacao Orientada\Aulas\Aula 01 - C#\Aula 01 - C#\obj\Debug\net10.0\ref\Aula 01 - C#.dll

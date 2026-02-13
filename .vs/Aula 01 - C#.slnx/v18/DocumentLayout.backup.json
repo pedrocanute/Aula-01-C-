@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|c:\\users\\pedro\\onedrive\\senac\\3\u00BA periodo\\programacao orientada\\aulas\\aula 01 - c#\\aula 01 - c#\\dado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|solutionrelative:aula 01 - c#\\dado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|c:\\users\\pedro\\onedrive\\senac\\3\u00BA periodo\\programacao orientada\\aulas\\aula 01 - c#\\aula 01 - c#\\sortear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|solutionrelative:aula 01 - c#\\sortear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|c:\\users\\pedro\\onedrive\\senac\\3\u00BA periodo\\programacao orientada\\aulas\\aula 01 - c#\\aula 01 - c#\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|solutionrelative:aula 01 - c#\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|c:\\users\\pedro\\onedrive\\senac\\3\u00BA periodo\\programacao orientada\\aulas\\aula 01 - c#\\aula 01 - c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7CAF95-1F85-4D61-4765-51AE7E6D9BB3}|Aula 01 - C#\\Aula 01 - C#.csproj|solutionrelative:aula 01 - c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dado.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\dado.cs",
+              "RelativeDocumentMoniker": "Aula 01 - C#\\dado.cs",
+              "ToolTip": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\dado.cs",
+              "RelativeToolTip": "Aula 01 - C#\\dado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:27:00.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Array.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\Array.cs",
+              "RelativeDocumentMoniker": "Aula 01 - C#\\Array.cs",
+              "ToolTip": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\Array.cs",
+              "RelativeToolTip": "Aula 01 - C#\\Array.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:19:03.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sortear.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\sortear.cs",
+              "RelativeDocumentMoniker": "Aula 01 - C#\\sortear.cs",
+              "ToolTip": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\sortear.cs",
+              "RelativeToolTip": "Aula 01 - C#\\sortear.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T00:48:29.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\Program.cs",
+              "RelativeDocumentMoniker": "Aula 01 - C#\\Program.cs",
+              "ToolTip": "C:\\Users\\pedro\\OneDrive\\SENAC\\3\u00BA Periodo\\Programacao Orientada\\Aulas\\Aula 01 - C#\\Aula 01 - C#\\Program.cs",
+              "RelativeToolTip": "Aula 01 - C#\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T23:39:09.561Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
